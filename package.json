@@ -1,0 +1,17 @@
+{
+  "name": "saucedemo-cypress-e2e-sp23-bse-103",
+  "version": "1.0.0",
+  "description": "CSE482 Automated Software Testing - Part B: Cypress End-to-End Testing (SP23-BSE-103)",
+  "author": "Abdullah Sulehri (SP23-BSE-103)",
+  "license": "MIT",
+  "scripts": {
+    "test": "cypress run",
+    "cy:run": "cypress run",
+    "cy:open": "cypress open",
+    "cy:task1": "cypress run --spec \"cypress/e2e/task1/**/*.cy.js\"",
+    "cy:task2": "cypress run --spec \"cypress/e2e/task2/**/*.cy.js\""
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0"
+  }
+}
