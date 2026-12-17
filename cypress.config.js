@@ -9,6 +9,7 @@ module.exports = defineConfig({
     defaultCommandTimeout: 10000,
     pageLoadTimeout: 30000,
     video: false,
+    trashAssetsBeforeRuns: false,
     setupNodeEvents(on, config) {
       return config;
     },
